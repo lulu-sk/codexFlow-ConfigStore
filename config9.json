@@ -32,12 +32,12 @@
   ],
   "announces": [],
   "latest": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "notesLocale": "zh",
-    "notes": "1. 支持在应用内下载并安装新版本\n2. 新增内置 Grok Build，支持新建与恢复会话、浏览历史、工作树并行、发送图片、任务提醒和额度查看\n3. 历史支持搜索消息正文，可选当前项目、项目组或全部会话\n4. 会话支持收藏与改名，终端标签自动使用 CLI 保存的会话标题\n5. 消息支持定时发送或按间隔、次数循环发送，可附带图片和文件\n6. Antigravity 支持新版会话历史，顶栏可切换官方登录或已保存的 API 密钥\n7. Codex 为使用内置模型清单的第三方服务开放 /ultrafast 档位\n8. Git 工作台在推送、重置、变基、冲突和工作树操作前复核目标，拉取后恢复改动与批量回滚更可靠\n9. 修复 Win10 下缩放 Codex 终端时的闪退\n10. 另有历史会话、终端、Git 工作台等 30 余项改进与修复，详见发布页",
+    "notes": "1. 新建终端或继续会话可一键切换为管理员身份\n2. 在输入框里随手切换模型和推理强度\n3. 文字和图片可以暂存，换项目、重启后都能接着用\n4. 输入区高度可以拖动调整\n5. 终端右键可以复制链接，选中的内容不会丢\n6. Codex 图标里新增 Ultrafast 一键开关（实验性）\n7. 历史里的路径点了就能打开\n8. 子代理会话归入所属的主会话\n9. 历史支持多选删除\n10. 提升界面动画渲染性能，粘贴图片更流畅\n11. 多项稳定性改进",
     "notesLocales": {
-      "zh": "1. 支持在应用内下载并安装新版本\n2. 新增内置 Grok Build，支持新建与恢复会话、浏览历史、工作树并行、发送图片、任务提醒和额度查看\n3. 历史支持搜索消息正文，可选当前项目、项目组或全部会话\n4. 会话支持收藏与改名，终端标签自动使用 CLI 保存的会话标题\n5. 消息支持定时发送或按间隔、次数循环发送，可附带图片和文件\n6. Antigravity 支持新版会话历史，顶栏可切换官方登录或已保存的 API 密钥\n7. Codex 为使用内置模型清单的第三方服务开放 /ultrafast 档位\n8. Git 工作台在推送、重置、变基、冲突和工作树操作前复核目标，拉取后恢复改动与批量回滚更可靠\n9. 修复 Win10 下缩放 Codex 终端时的闪退\n10. 另有历史会话、终端、Git 工作台等 30 余项改进与修复，详见发布页",
-      "en": "1. Download and install new versions right inside the app\n2. Added built-in Grok Build with new and resumed sessions, history browsing, parallel worktrees, images, task alerts, and usage\n3. Search message bodies in history across the current project, a project group, or all sessions\n4. Favorite and rename sessions; terminal tabs use titles saved by the CLI\n5. Schedule messages or repeat them by interval or count, with images and files attached\n6. Antigravity supports the new session history; switch between official sign-in and saved API keys from the top bar\n7. Codex enables the /ultrafast tier for third-party providers using the built-in model catalog\n8. The Git workbench re-checks targets before push, reset, rebase, conflict, and worktree actions, with more reliable restore after pull and bulk rollback\n9. Fixed a crash when resizing a Codex terminal on Windows 10\n10. Plus 30+ other improvements and fixes across history, terminal, and the Git workbench; see the release page for details"
+      "zh": "1. 新建终端或继续会话可一键切换为管理员身份\n2. 在输入框里随手切换模型和推理强度\n3. 文字和图片可以暂存，换项目、重启后都能接着用\n4. 输入区高度可以拖动调整\n5. 终端右键可以复制链接，选中的内容不会丢\n6. Codex 图标里新增 Ultrafast 一键开关（实验性）\n7. 历史里的路径点了就能打开\n8. 子代理会话归入所属的主会话\n9. 历史支持多选删除\n10. 提升界面动画渲染性能，粘贴图片更流畅\n11. 多项稳定性改进",
+      "en": "1. Run new or resumed sessions as administrator in one click\n2. Switch models and reasoning effort right in the input box\n3. Stash text and images, and pick them up in any project, even after a restart\n4. Drag to resize the input area\n5. Copy links from the terminal's right-click menu, and keep your selection\n6. New Ultrafast toggle in the Codex icon (experimental)\n7. Click paths in history to open them\n8. Subagent sessions are grouped under their main session\n9. Bulk delete in history\n10. Better UI animation performance and smoother image pasting\n11. Stability improvements"
     },
     "url": "https://github.com/lulu-sk/CodexFlow/releases/latest"
   }
